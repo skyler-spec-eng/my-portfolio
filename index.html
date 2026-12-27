@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>username: сайты для кафе и Telegram-боты</title>
+<meta name="description" content="Одностраничные сайты для кафе и кофеен, Telegram-боты и скрипты на Python. Услуги, работы, цены, контакты.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1E1D1B;--card:#2B2927;--line:#3D3A36;--text:#E3DFD8;--muted:#A6A096;--accent:#B8A99A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.6 Manrope,system-ui,-apple-system,sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding-top:14px;padding-bottom:14px}
+a{color:var(--text);text-underline-offset:4px;text-decoration-color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.name{font-weight:700;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 0}
+nav a:hover{color:var(--text)}
+section{padding:40px 0;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(1.75rem,5vw,2.75rem);line-height:1.2;letter-spacing:-.01em;max-width:20ch;margin-bottom:16px}
+h2{font-size:1.35rem;margin-bottom:18px}
+h3{font-size:1.05rem}
+p{max-width:65ch}
+.muted{color:var(--muted)}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-block;padding:9px 20px;border:1px solid var(--accent);border-radius:3px;text-decoration:none;font-weight:500}
+.btn:hover{background:var(--card)}
+.skills{list-style:none;margin:18px 0;border-top:1px solid var(--line);max-width:65ch}
+.skills li{padding:9px 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.card svg{width:100%;height:auto;background:var(--bg);border-radius:2px}
+.card.main{grid-column:1/-1}
+.price{width:100%;border-top:1px solid var(--line)}
+.price div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--line)}
+.price dd{color:var(--accent);font-weight:500}
+.note{margin-top:14px}
+.contacts{list-style:none}
+.contacts li{display:flex;flex-wrap:wrap;gap:4px 16px;padding:6px 0}
+.contacts span{color:var(--muted);min-width:90px}
+footer{padding:20px 0;color:var(--muted);font-size:.875rem}
+@media (min-width:700px){
+ .card.main{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;align-items:center}
+}
+@media (min-width:768px){
+ .wrap{max-width:1040px;margin:0 auto;padding-left:24px;padding-right:24px}
+ .btn{width:auto}
+ .grid{grid-template-columns:1fr 1fr}
+ .card svg{max-height:200px}
+ .price{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+ .price div{flex-direction:column;justify-content:flex-start}
+ .price div:last-child{grid-column:1/-1}
+}
+@media (min-width:1024px){
+ section{padding:48px 0}
+ .card{padding:24px}
+ .card.main{column-gap:32px}
+ .card.main svg{max-width:420px;max-height:240px;justify-self:center}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="name" href="#top">username</a>
+  <nav aria-label="Разделы">
+   <a href="#services">Услуги</a>
+   <a href="#works">Работы</a>
+   <a href="#prices">Цены</a>
+   <a href="#contacts">Контакты</a>
+  </nav>
+ </div>
+</header>
+
+<main class="wrap" id="top">
+
+ <section>
+18:52
+<h1>Делаю сайты для кафе и кофеен, пишу Telegram-ботов на Python</h1>
+  <p class="muted">Одностраничные сайты: меню, цены, контакты, карта, адаптив. Боты и скрипты на Python, если нужна автоматизация.</p>
+  <div class="buttons">
+   <a class="btn" href="#works">Работы</a>
+   <a class="btn" href="#contacts">Написать</a>
+  </div>
+ </section>
+
+ <section>
+  <h2>О себе</h2>
+  <p>Занимаюсь веб-разработкой около года. Верстаю адаптивные сайты на HTML, CSS и JavaScript, пишу Telegram-ботов и прикладные скрипты на Python. Делаю для кофеен, кафе и небольших заведений.</p>
+  <ul class="skills">
+   <li>HTML, CSS, JavaScript (адаптив, меню, простые анимации)</li>
+   <li>Python (Telegram-боты, скрипты)</li>
+   <li>GitHub Pages</li>
+  </ul>
+  <p class="muted">Делаю сайты-визитки и меню без онлайн-бронирования столиков и личных кабинетов.</p>
+ </section>
+
+ <section id="works">
+  <h2>Работы</h2>
+  <div class="grid">
+
+   <article class="card main">
+    <svg viewBox="0 0 320 180" role="img" aria-label="Схема сайта кофейни: чашка и список меню">
+     <g fill="none" stroke="#B8A99A" stroke-width="2" stroke-linecap="round">
+      <path d="M50 85h70v30a30 30 0 0 1-30 30H80a30 30 0 0 1-30-30zM120 95h8a13 13 0 0 1 0 26h-10M40 156h92"/>
+      <path d="M70 70c-8-10 8-16 0-28M90 70c-8-10 8-16 0-28" opacity=".6"/>
+     </g>
+     <path d="M175 52h110M175 80h110M175 108h110M175 136h70" stroke="#3D3A36" stroke-width="8"/>
+    </svg>
+    <div class="card-text">
+     <h3>Сайт кофейни</h3>
+     <p>Одностраничный сайт кофейни: меню напитков и десертов, цены, контакты, карта проезда, адаптив под телефон. Тёплая бежевая палитра, анимация пара у чашки.</p>
+     <p class="muted">HTML, CSS, JavaScript</p>
+    </div>
+   </article>
+
+   <article class="card">
+    <svg viewBox="0 0 320 150" role="img" aria-label="Схема переписки с ботом">
+     <g fill="#2B2927" stroke="#3D3A36">
+      <rect x="30" y="22" width="170" height="30" rx="4"/>
+      <rect x="120" y="62" width="170" height="30" rx="4"/>
+      <rect x="30" y="102" width="130" height="30" rx="4"/>
+     </g>
+     <path d="M44 37h110M134 77h130M44 117h80" stroke="#9E8F80" stroke-width="4"/>
+    </svg>
+    <h3>Telegram-бот на Python</h3>
+    <p>Бот для приёма заявок или ответов на частые вопросы. Написан на Python, работает через Telegram API.</p>
+    <p class="muted">Python, Telegram API</p>
+   </article>
+
+   <article class="card">
+    <svg viewBox="0 0 320 150" role="img" aria-label="Схема страницы с услугами и ценами">
+     <path d="M30 28h100" stroke="#B8A99A" stroke-width="8"/>
+     <path d="M30 62h180M30 88h160M30 114h190" stroke="#3D3A36" stroke-width="8"/>
+     <path d="M250 62h40M250 88h40M250 114h40" stroke="#9E8F80" stroke-width="8"/>
+    </svg>
+    <h3>Шаблон сайта-визитки</h3>
+    <p>Страница с услугами, ценами и контактами. Подходит для кафе, салонов, локальных заведений.</p>
+    <p class="muted">HTML, CSS</p>
+   </article>
+
+  </div>
+ </section>
+
+ <section id="services">
+  <h2>Услуги и цены</h2>
+  <dl class="price" id="prices">
+   <div><dt>Сайт-визитка или одностраничник для кофейни или кафе</dt><dd>от 1500 ₽, зависит от объёма и сложности</dd></div>
+   <div><dt>Telegram-бот на Python</dt><dd>от 1000 ₽, стоимость по задаче</dd></div>
+   <div><dt>Скрипт или доработка на Python</dt><dd>по договорённости</dd></div>
+  </dl>
+  <p class="muted note">Без бронирования столиков, онлайн-оплаты и личных кабинетов. Точная цена после обсуждения задачи.</p>
+ </section>
+
+ <section id="contacts">
+  <h2>Контакты</h2>
+  <ul class="contacts">
+   <li><span>Telegram</span><a href="https://t.me/my_portfolio_site" target="_blank" rel="noopener">@my_portfolio_site</a></li>
+  </ul>
+ </section>
+
+</main>
+
+<footer><div class="wrap">© 2026 username</div></footer>
+
+</body>
+</html>
