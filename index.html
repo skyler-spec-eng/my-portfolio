@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>username: сайты для кафе и Telegram-боты</title>
-<meta name="description" content="Одностраничные сайты визитки под ваши задачи, Telegram-боты и скрипты на Python. Услуги, работы, цены, контакты.">
+<title>my_portfolio_site: сайты и Telegram-боты</title>
+<meta name="description" content="Одностраничные сайты для кафе и кофеен, Telegram-боты и скрипты на Python. Услуги, работы, цены, контакты.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
@@ -64,13 +64,37 @@ footer{padding:20px 0;color:var(--muted);font-size:.875rem}
  .card.main svg{max-width:420px;max-height:240px;justify-self:center}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+button.btn{background:transparent;color:inherit;font:inherit;font-weight:500;cursor:pointer}
+.btn{transition:transform .15s,background-color .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);background:var(--card)}
+
+.card .btn:hover{background:var(--line)}
+.btn:active{transform:scale(.96);background:var(--line)}
+nav a{transition:color .2s}
+.card{transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card .buttons,.card>.btn{margin-top:4px}
+h1,h1~*{animation:rise .7s both}
+h1~p{animation-delay:.15s}
+h1~.buttons{animation-delay:.3s}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.js .reveal.shown{opacity:1;transform:none}
+.steam{animation:steam 2.8s ease-in-out infinite}
+dialog{margin:auto;width:min(92vw,480px);max-height:85vh;padding:24px;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:4px}
+dialog[open]{animation:rise .25s both}
+dialog::backdrop{background:rgba(0,0,0,.65)}
+dialog h3{margin-bottom:12px}
+dialog p{margin-bottom:10px}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes steam{0%,100%{opacity:.25;transform:translateY(3px)}50%{opacity:.8;transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
 <header>
  <div class="wrap">
-  <a class="name" href="#top">username</a>
+  <a class="name" href="#top">my_portfolio_site</a>
   <nav aria-label="Разделы">
    <a href="#services">Услуги</a>
    <a href="#works">Работы</a>
@@ -83,7 +107,7 @@ footer{padding:20px 0;color:var(--muted);font-size:.875rem}
 <main class="wrap" id="top">
 
  <section>
-  <h1>Делаю сайты для кафе и кофеен, пишу Telegram-ботов на Python</h1>
+  <h1>Делаю сайты под вашу задачу, пишу Telegram-ботов на Python</h1>
   <p class="muted">Одностраничные сайты: меню, цены, контакты, карта, адаптив. Боты и скрипты на Python, если нужна автоматизация.</p>
   <div class="buttons">
    <a class="btn" href="#works">Работы</a>
@@ -110,7 +134,7 @@ footer{padding:20px 0;color:var(--muted);font-size:.875rem}
     <svg viewBox="0 0 320 180" role="img" aria-label="Схема сайта кофейни: чашка и список меню">
      <g fill="none" stroke="#B8A99A" stroke-width="2" stroke-linecap="round">
       <path d="M50 85h70v30a30 30 0 0 1-30 30H80a30 30 0 0 1-30-30zM120 95h8a13 13 0 0 1 0 26h-10M40 156h92"/>
-      <path d="M70 70c-8-10 8-16 0-28M90 70c-8-10 8-16 0-28" opacity=".6"/>
+      <path d="M70 70c-8-10 8-16 0-28M90 70c-8-10 8-16 0-28" class="steam"/>
      </g>
      <path d="M175 52h110M175 80h110M175 108h110M175 136h70" stroke="#3D3A36" stroke-width="8"/>
     </svg>
@@ -118,6 +142,7 @@ footer{padding:20px 0;color:var(--muted);font-size:.875rem}
      <h3>Сайт кофейни</h3>
      <p>Одностраничный сайт кофейни: меню напитков и десертов, цены, контакты, карта проезда, адаптив под телефон. Тёплая бежевая палитра, анимация пара у чашки.</p>
      <p class="muted">HTML, CSS, JavaScript</p>
+     <button type="button" class="btn more" data-price="Сайт: от 1000 ₽, зависит от объёма и сложности">Подробнее</button>
     </div>
    </article>
 
@@ -131,11 +156,12 @@ footer{padding:20px 0;color:var(--muted);font-size:.875rem}
      <path d="M44 37h110M134 77h130M44 117h80" stroke="#9E8F80" stroke-width="4"/>
     </svg>
     <h3>Telegram-бот на Python</h3>
-    <p>Бот для приёма заявок или ответов на частые вопросы. Написан на Python, работает через Telegram API.</p>
-    <p class="muted">Python, Telegram API</p>
-   </article>
 
-   <article class="card">
+<p>Бот для приёма заявок или ответов на частые вопросы. Написан на Python, работает через Telegram API.</p>
+    <p class="muted">Python, Telegram API</p>
+     <button type="button" class="btn more" data-price="Telegram-бот: от 500 ₽, стоимость по задаче">Подробнее</button>
+   </article>
+<article class="card">
     <svg viewBox="0 0 320 150" role="img" aria-label="Схема страницы с услугами и ценами">
      <path d="M30 28h100" stroke="#B8A99A" stroke-width="8"/>
      <path d="M30 62h180M30 88h160M30 114h190" stroke="#3D3A36" stroke-width="8"/>
@@ -144,6 +170,7 @@ footer{padding:20px 0;color:var(--muted);font-size:.875rem}
     <h3>Шаблон сайта-визитки</h3>
     <p>Страница с услугами, ценами и контактами. Подходит для кафе, салонов, локальных заведений.</p>
     <p class="muted">HTML, CSS</p>
+     <button type="button" class="btn more" data-price="Сайт: от 1000 ₽, зависит от объёма и сложности">Подробнее</button>
    </article>
 
   </div>
@@ -152,8 +179,8 @@ footer{padding:20px 0;color:var(--muted);font-size:.875rem}
  <section id="services">
   <h2>Услуги и цены</h2>
   <dl class="price" id="prices">
-   <div><dt>Сайт-визитка или одностраничник для кофейни или кафе</dt><dd>от 1500 ₽, зависит от объёма и сложности</dd></div>
-   <div><dt>Telegram-бот на Python</dt><dd>от 1000 ₽, стоимость по задаче</dd></div>
+   <div><dt>Сайт-визитка или одностраничник для кофейни или кафе</dt><dd>от 1000 ₽, зависит от объёма и сложности</dd></div>
+   <div><dt>Telegram-бот на Python</dt><dd>от 500 ₽, стоимость по задаче</dd></div>
    <div><dt>Скрипт или доработка на Python</dt><dd>по договорённости</dd></div>
   </dl>
   <p class="muted note">Без бронирования столиков, онлайн-оплаты и личных кабинетов. Точная цена после обсуждения задачи.</p>
@@ -168,7 +195,34 @@ footer{padding:20px 0;color:var(--muted);font-size:.875rem}
 
 </main>
 
-<footer><div class="wrap">© 2026 username</div></footer>
+<footer><div class="wrap">© 2026 my_portfolio_site</div></footer>
 
+<dialog id="info" aria-labelledby="info-title">
+ <h3 id="info-title"></h3>
+ <p id="info-text"></p>
+ <p class="muted" id="info-stack"></p>
+ <p id="info-price"></p>
+ <div class="buttons">
+  <a class="btn" href="https://t.me/my_portfolio_site" target="_blank" rel="noopener">Написать в Telegram</a>
+  <form method="dialog"><button class="btn">Закрыть</button></form>
+ </div>
+</dialog>
+<script>
+const info=document.getElementById('info');
+document.querySelectorAll('.more').forEach(b=>b.addEventListener('click',()=>{
+  const c=b.closest('.card'),p=c.querySelectorAll('p');
+  document.getElementById('info-title').textContent=c.querySelector('h3').textContent;
+  document.getElementById('info-text').textContent=p[0].textContent;
+  document.getElementById('info-stack').textContent=p[1].textContent;
+  document.getElementById('info-price').textContent=b.dataset.price;
+  info.showModal();
+}));
+info.addEventListener('click',e=>{if(e.target===info){const r=info.getBoundingClientRect();if(e.clientX<r.lefte.clientX>r.righte.clientY<r.top||e.clientY>r.bottom)info.close();}});
+if('IntersectionObserver' in window){
+  document.documentElement.classList.add('js');
+  const io=new IntersectionObserver(list=>list.forEach(x=>{if(x.isIntersecting){x.target.classList.add('shown');io.unobserve(x.target);}}),{rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('main section:not(:first-child)').forEach(el=>{el.classList.add('reveal');io.observe(el);});
+}
+</script>
 </body>
 </html>
